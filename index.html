@@ -259,36 +259,34 @@ header.sc .fl{display:none}
 @keyframes twk{0%,100%{transform:scale(.4) rotate(0);opacity:.2}50%{transform:scale(1) rotate(90deg);opacity:1}}
 @keyframes flw{to{stroke-dashoffset:0}}
 @media (prefers-reduced-motion:reduce){.fl path{stroke-dashoffset:0!important}.sp{opacity:1;transform:none}}
-/* performance mode */
 #prog{width:100%;transform:scaleX(0);transform-origin:left;will-change:transform}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(600px 420px at 8% 0%,rgba(184,137,43,.2),transparent 70%),radial-gradient(520px 420px at 100% 28%,rgba(109,91,255,.1),transparent 70%)}
-header{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(7,7,11,.97)}
-header.sc{box-shadow:none}
-.ft{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(7,7,11,.9)}
-.ft::before{animation:none}
-.wn{filter:none;animation:none;background-size:100% 100%}
-h1 em{animation:none;background-size:100% 100%}
-.photo{animation:none}
-.photo::before{filter:none;animation:none;inset:-42px;background:radial-gradient(circle,rgba(230,195,110,.34),transparent 66%)}
-.chip{animation:none;box-shadow:0 6px 16px rgba(0,0,0,.5)}
-.chip::after{animation:none}
-.orbit{display:none}
+.aur{filter:none!important;opacity:1}
+.a1{width:640px;height:640px;top:-230px;left:-210px;background:radial-gradient(circle,rgba(184,137,43,.34),transparent 68%)}
+.a2{width:580px;height:580px;top:24%;right:-250px;background:radial-gradient(circle,rgba(109,91,255,.22),transparent 68%)}
+.a3{width:520px;height:520px;bottom:-200px;left:28%;background:radial-gradient(circle,rgba(194,65,12,.16),transparent 68%)}
+header{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);background:rgba(7,7,11,.74)}
+.photo::before{filter:none;inset:-44px;background:radial-gradient(circle,rgba(230,195,110,.4),transparent 66%)}
+.wn{filter:none}
+.wnw{isolation:isolate}
+.wnw::before{content:"";position:absolute;inset:-8px -14px;background:radial-gradient(ellipse at center,rgba(230,195,110,.24),transparent 70%);pointer-events:none;z-index:-1}
+.mq{-webkit-mask:none;mask:none;position:relative}
+.mq::before,.mq::after{content:"";position:absolute;top:0;bottom:0;width:64px;z-index:2;pointer-events:none}
+.mq::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
+.mq::after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
 .tilt{transform-style:flat}
-.tilt::after{display:none}
-.mq{-webkit-mask:none;mask:none}
-.fab::after{display:none}
-#wfab::after{display:block}
-.ico::after{animation:none;display:none}
-.btn::after{display:none}
-.card:hover{transform:none}
-#pre .wn{clip-path:none;opacity:0;animation:fadein .5s ease .05s forwards}
-#pre .fl path{animation-duration:.7s;animation-delay:.2s}
-@keyframes fadein{to{opacity:1}}
+@keyframes shine{0%,62%{background-position:0 0}100%{background-position:-220% 0}}
+.lite #bg,.lite .aur,.lite #glow,.lite .orbit{display:none!important}
+.lite .photo,.lite .ring,.lite .chip,.lite .chip::after,.lite .sp,.lite .fab::after,.lite .ico::after,.lite .mt,.lite .hero h1 em,.lite .wn,.lite .ft::before{animation:none!important}
+.lite header{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(7,7,11,.97)}
+.lite .tilt::after,.lite .btn::after{display:none}
+@keyframes shine{to{background-position:-220% 0}}
+header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(7,7,11,.62)}
+.lite header{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(7,7,11,.97)}
 </style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Qazi Zeeshan","jobTitle":"SEO Expert, Guest Posting and Link Building Specialist","url":"https://qazizeeshan625-png.github.io/","email":"mailto:qazizeeshan625@gmail.com","sameAs":["https://www.facebook.com/share/1APspJphNU/","https://www.linkedin.com/in/qazi-zeeshan-9332b221a"]}</script>
 </head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="flg" x1="0" x2="1"><stop offset="0" stop-color="#8a6420"/><stop offset=".5" stop-color="#fff1bd"/><stop offset="1" stop-color="#8a6420"/></linearGradient></defs></svg>
 <div id="pre"><span class="wm"><span class="wnw"><span class="wn">Qazi Zeeshan</span><i class="sp"></i></span><svg class="fl" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6C40 1 80 10 125 5S185 3 198 6" fill="none" stroke="url(#flg)" stroke-width="1.6" stroke-linecap="round" pathLength="1"/></svg><span class="wt">SEO · Guest Posting</span></span></div>
-<div id="prog"></div>
+<div id="prog"></div><canvas id="bg"></canvas><i class="aur a1"></i><i class="aur a2"></i><i class="aur a3"></i><div id="glow"></div>
 <header><nav><a class="logo" href="#home"><span class="wm"><span class="wnw"><span class="wn">Qazi Zeeshan</span><i class="sp"></i></span><svg class="fl" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6C40 1 80 10 125 5S185 3 198 6" fill="none" stroke="url(#flg)" stroke-width="1.6" stroke-linecap="round" pathLength="1"/></svg><span class="wt">SEO · Guest Posting</span></span></a><div class="links"><a class="l" href="#home">Home</a><a class="l" href="#about">About</a><a class="l" href="#contact">Contact</a><a class="l" href="#services">Services</a><a class="l" href="#work">Work</a><a class="l" href="#guest-post">Guest Post</a><a class="l" href="#reviews">Reviews</a></div><a class="hire" target="_blank" rel="noopener" href="https://wa.me/923027769906?text=Hi%20Zeeshan%2C%20I%20want%20to%20hire%20you.">Hire me</a></nav></header>
 <main>
 <section class="page" id="home">
@@ -364,7 +362,7 @@ h1 em{animation:none;background-size:100% 100%}
 <div><a class="logo" href="#home"><span class="wm"><span class="wnw"><span class="wn">Qazi Zeeshan</span><i class="sp"></i></span><svg class="fl" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6C40 1 80 10 125 5S185 3 198 6" fill="none" stroke="url(#flg)" stroke-width="1.6" stroke-linecap="round" pathLength="1"/></svg><span class="wt">SEO · Guest Posting</span></span></a><p>SEO expert, guest posting and link building specialist. Rankings, backlinks and content for your website.</p></div>
 <div><h4>Pages</h4><a href="#home">Home</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#services">Services</a><a href="#work">Work</a><a href="#guest-post">Guest Post</a><a href="#reviews">Reviews</a></div>
 <div><h4>Contact</h4><a target="_blank" rel="noopener" href="https://wa.me/923027769906">WhatsApp: +92 302 7769906</a><a target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=qazizeeshan625@gmail.com&amp;su=Project%20Inquiry">qazizeeshan625@gmail.com</a><a target="_blank" rel="noopener" href="https://www.facebook.com/share/1APspJphNU/">Facebook profile</a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/qazi-zeeshan-9332b221a">LinkedIn profile</a></div>
-</div><div class="fb"><span>© 2026 Qazi Zeeshan. All rights reserved.</span><a href="#" id="up2">Back to top ↑</a></div></footer>
+</div><div class="fb"><span>© 2026 Qazi Zeeshan. All rights reserved.</span><a href="#" id="lt">Animations: On</a><a href="#" id="up2">Back to top ↑</a></div></footer>
 <button id="top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 6-6 6 6"/></svg></button>
 <a id="lfab" class="fab" target="_blank" rel="noopener" href="https://www.linkedin.com/in/qazi-zeeshan-9332b221a" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24"><path fill="#fff" d="M7.1 9.6h2.3V17H7.1zM8.25 6.2a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM10.9 9.6h2.2v1c.3-.6 1.1-1.2 2.3-1.2 2.4 0 2.8 1.6 2.8 3.6V17h-2.3v-3.5c0-.8 0-1.9-1.2-1.9s-1.4.9-1.4 1.8V17h-2.3z"/></svg></a>
 <a id="ffab" class="fab" target="_blank" rel="noopener" href="https://www.facebook.com/share/1APspJphNU/" aria-label="Facebook profile"><svg viewBox="0 0 24 24"><path fill="#fff" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.7c0-.9.3-1.5 1.5-1.5h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.3H8v3h2.6V21z"/></svg></a>
@@ -380,11 +378,34 @@ document.querySelectorAll(".l").forEach(function(a){a.classList.toggle("on",a.ge
 
 window.scrollTo(0,0);cnt()}
 addEventListener("hashchange",show);show();
+var root=document.documentElement,lite=false;
+try{localStorage.removeItem("qzLite");if(localStorage.getItem("qzOff")==="1"){lite=true;root.classList.add("lite")}}catch(e){}
+var cv=document.getElementById("bg"),cx=cv.getContext("2d"),W=0,H=0,P=[],mx=-999,my=-999,lts=0,on=false,lw=0;
+function rs(){lw=innerWidth;W=cv.width=innerWidth;H=cv.height=innerHeight;P=[];var n=Math.min(70,Math.floor(W*H/22000));for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3})}
+function dr(){cx.clearRect(0,0,W,H);for(var i=0;i<P.length;i++){var p=P[i];if(!rm){p.x+=p.vx;p.y+=p.vy}if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;cx.fillStyle="rgba(230,195,110,.7)";cx.beginPath();cx.arc(p.x,p.y,1.4,0,6.3);cx.fill();for(var j=i+1;j<P.length;j++){var q=P[j],dx=p.x-q.x,dy=p.y-q.y;if(dx*dx+dy*dy<14400){var d=Math.sqrt(dx*dx+dy*dy);cx.strokeStyle="rgba(230,195,110,"+(.16*(1-d/120))+")";cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}var m=Math.hypot(p.x-mx,p.y-my);if(m<150){cx.strokeStyle="rgba(255,241,189,"+(.3*(1-m/150))+")";cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(mx,my);cx.stroke()}}}
+function loop(ts){if(lite||rm||document.hidden){on=false;return}requestAnimationFrame(loop);dr()}
+function go(){if(!on&&!lite&&!rm){on=true;requestAnimationFrame(loop)}}
+function setLite(v){lite=v;root.classList.toggle("lite",v);try{localStorage.setItem("qzOff",v?"1":"0")}catch(e){}var b=document.getElementById("lt");if(b)b.textContent=v?"Animations: Off":"Animations: On";if(v)cx.clearRect(0,0,W,H);else go()}
+rs();if(rm)dr();else go();
+document.addEventListener("visibilitychange",go);
+addEventListener("resize",function(){if(innerWidth!==lw){rs();if(rm)dr()}});
+document.getElementById("lt").textContent=lite?"Animations: Off":"Animations: On";
+document.getElementById("lt").addEventListener("click",function(e){e.preventDefault();setLite(!lite)});
+var g=document.getElementById("glow");
+addEventListener("pointermove",function(e){if(e.pointerType==="touch")return;mx=e.clientX;my=e.clientY;if(lite)return;g.style.opacity=1;g.style.transform="translate("+e.clientX+"px,"+e.clientY+"px)"},{passive:true});
 var pg=document.getElementById("prog"),tk=0;
 addEventListener("scroll",function(){if(tk)return;tk=1;requestAnimationFrame(function(){var d=document.documentElement,m=d.scrollHeight-innerHeight;pg.style.transform="scaleX("+(m>0?d.scrollTop/m:0)+")";tk=0})},{passive:true});
 var R=["SEO Expert","Guest Posting Expert","Link Building Specialist","Content Writer","Meta Ads Marketer","WordPress Developer"],ri=0,ci=0,dl=false,tw=document.getElementById("tw");
 function ty(){var w=R[ri];ci+=dl?-1:1;tw.textContent=w.slice(0,ci);var t=dl?40:85;if(!dl&&ci===w.length){dl=true;t=1500}else if(dl&&ci===0){dl=false;ri=(ri+1)%R.length;t=300}setTimeout(ty,t)}
 if(rm)tw.textContent=R[0];else ty();
+if(matchMedia("(pointer:fine)").matches&&!rm){
+document.querySelectorAll(".tilt").forEach(function(e){var r=null,raf=0,ex=0,ey=0;e.addEventListener("pointerenter",function(){r=e.getBoundingClientRect()});e.addEventListener("pointermove",function(ev){if(lite||!r)return;ex=ev.clientX;ey=ev.clientY;if(raf)return;raf=requestAnimationFrame(function(){raf=0;if(!r)return;var x=(ex-r.left)/r.width,y=(ey-r.top)/r.height;e.style.transform="perspective(700px) rotateX("+((.5-y)*9)+"deg) rotateY("+((x-.5)*11)+"deg) translateY(-4px)";e.style.setProperty("--mx",x*100+"%");e.style.setProperty("--my",y*100+"%")})});e.addEventListener("pointerleave",function(){r=null;e.style.transform=""})});
+document.querySelectorAll(".mag").forEach(function(e){var r=null;e.addEventListener("pointerenter",function(){r=e.getBoundingClientRect()});e.addEventListener("pointermove",function(ev){if(lite||!r)return;e.style.transform="translate("+((ev.clientX-r.left)/r.width-.5)*12+"px,"+((ev.clientY-r.top)/r.height-.5)*10+"px)"});e.addEventListener("pointerleave",function(){r=null;e.style.transform=""})});
+var ph=document.getElementById("ph"),me=ph.querySelector(".me"),hr=document.querySelector(".hero"),pr=null;
+hr.addEventListener("pointerenter",function(){pr=ph.getBoundingClientRect()});
+hr.addEventListener("pointermove",function(ev){if(lite||!pr)return;me.style.transform="translate("+((ev.clientX-pr.left-pr.width/2)/pr.width*10)+"px,"+((ev.clientY-pr.top-pr.height/2)/pr.height*10)+"px) scale(1.03)"});
+hr.addEventListener("pointerleave",function(){pr=null;me.style.transform=""});
+}
 var lb=document.getElementById("lb");
 document.querySelectorAll(".shots img").forEach(function(i){i.addEventListener("click",function(){lb.firstElementChild.src=i.src;lb.classList.add("on")})});
 lb.addEventListener("click",function(){lb.classList.remove("on")});
@@ -415,7 +436,7 @@ addEventListener("scroll",function(){hdr.classList.toggle("sc",scrollY>30);tp.cl
 function up(e){e.preventDefault();scrollTo({top:0,behavior:rm?"auto":"smooth"})}
 tp.addEventListener("click",up);document.getElementById("up2").addEventListener("click",up);
 var pre=document.getElementById("pre"),t0=performance.now();
-function hidePre(){if(!pre)return;var w=Math.max(0,600-(performance.now()-t0));setTimeout(function(){pre.classList.add("out");setTimeout(function(){pre.remove()},500)},w)}
+function hidePre(){if(!pre)return;var w=Math.max(0,850-(performance.now()-t0));setTimeout(function(){pre.classList.add("out");setTimeout(function(){pre.remove()},500)},w)}
 if(document.readyState==="complete")hidePre();else addEventListener("load",hidePre);
 var CFG={form:"",entries:{rating:"",name:"",service:"",review:"",profile:""},sheet:"",approval:true};
 var rt=0,sb=document.querySelectorAll("#stars button");
